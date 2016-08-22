@@ -8,3 +8,13 @@ Collects input from multiple sensor nodes (see below). Utilizes internet connect
 **Add-Ons:**<br>
 ESP8266 WiFi
 
+
+***
+## Sensor Node
+**Function:**
+
+
+###Details:
+**SBC:** Arduino Nano
+
+**Add-Ons:**<br>
