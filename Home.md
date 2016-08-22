@@ -8,9 +8,9 @@ Overview
 
 Ultimate goal is to have a system of sensors gathering localized envionmental data, as well as the harvesting of regional weather data (current and forecast) all being collected and recorded by a central server which then publishes the information in a pretty, easy to consume format via HTTP for easy multi-platform device compatibility.
 
-Hardware
+[Hardware](https://github.com/HobbsSquad/Weather/wiki/Hardware)
 
-Final hardware choices, topology and construction is still in flux (as of 8/18/2016). Here's the general idea:
+
 
 Role: Central Server
 Hardare: Raspberry Pi, RF receiver
