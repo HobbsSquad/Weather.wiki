@@ -14,7 +14,7 @@ ESP8266 WiFi
 ***
 ## Sensor Node
 **Function:**
-
+Collects temperature and humidity information from a given position in, or near, the house. Wirelessly transmits the data to the central server. Exterior node(s) may also measure and transmit barmetric pressure, wind speed/direction, or other conditions. Nodes will be strategically placed in and around the house and need to be discrete and out of harm's way.
 
 ###Details:
 **SBC:** Arduino Nano
